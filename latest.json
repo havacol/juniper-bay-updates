@@ -1,0 +1,9 @@
+{
+ "version": "2.9.0",
+ "engine": "4.6.2",
+ "base": "2.5.0",
+ "file": "game-2.9.0.pck",
+ "size": 17186060,
+ "sha256": "1d9bb09df3dc1baa06c8f957739a40261a06d56593a90249d141c99aba52eabf",
+ "notes": "New: a calmer title screen and pause menu, everything in two places."
+}
